@@ -1,0 +1,106 @@
+@font-face {
+    font-family: 'Figtree';
+    src: url(fonts/Figtree-VariableFont_wght.ttf) format('truetype');
+    font-weight: normal;
+    font-size: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Figtree';
+    src: url(fonts/Figtree-ExtraBold.ttf) format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Figtree';
+    src: url(fonts/Figtree-Medium.ttf) format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    font-family: 'Figtree';
+    line-height: 150%;
+    background-color: #F4D04E;
+    color: #111111;
+}
+
+h1 {
+    font-weight: bold;
+    font-style: normal;
+    font-size: 24px;
+}
+
+p {
+    font-size: 16px;
+}
+
+time {
+    display: block;
+    margin: 12px 0px;
+    font-size: 14px;
+}
+
+article {
+    box-sizing: border-box;
+    background-color: #ffffff;
+    max-width: 400px;
+    min-width: 300px;
+    margin: 150px auto;
+    border: 1px solid black;
+    border-radius: 20px;
+    box-shadow: 10px 10px black;
+}
+
+article:hover {
+    box-shadow: 20px 20px black;
+}
+
+article:hover h1 {
+    color: #F4D04E;
+}
+
+.card_pic {
+    height: 200px;
+    margin: 24px 24px;
+}
+
+.pic {
+    width: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.content {
+    margin: 0 24px 0 24px;
+}
+
+.category {
+    display: inline-block;
+    background-color: #F4D04E;
+    border-radius: 4px;
+    padding: 4px 12px;
+    margin: 8px 0 0 0;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.text_grey {
+    color: #6B6B6B;
+}
+
+.author {
+    margin: 0px 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.icon {
+    width: 32px;
+    height: 32px;
+}
